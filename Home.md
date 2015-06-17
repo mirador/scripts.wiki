@@ -1,3 +1,3 @@
-Welcome to the Mirador Scripts wiki!
+### Welcome to the Mirador Scripts wiki!
 
-[Installing PyJNIus on Windows]
+[Installing PyJNIus on Windows](windows-install)
